@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { motion } from "framer-motion";
 import { FiEye, FiChevronDown } from "react-icons/fi";
-import { FaGithub, FaUtensils, FaPlane, FaCar, FaImage, FaShieldAlt, FaFilePdf } from "react-icons/fa";
+import { FaGithub, FaUtensils, FaPlane, FaCar, FaImage, FaUsers, FaShieldAlt, FaFilePdf } from "react-icons/fa";
 import { fadeUp } from "./animationHelpers";
 
 // 16:9 Project Preview Area
@@ -54,8 +54,8 @@ const ProjectCardPreview = ({ screenshots = [], title, status, icon }) => {
             <div
               key={src}
               className={`absolute inset-0 w-full h-full flex items-center justify-center transition-all duration-700 ease-in-out ${i === currentIdx
-                  ? "opacity-100 scale-100"
-                  : "opacity-0 scale-95 pointer-events-none"
+                ? "opacity-100 scale-100"
+                : "opacity-0 scale-95 pointer-events-none"
                 }`}
             >
               {/* Ambient blurred backdrop */}
@@ -91,8 +91,8 @@ const ProjectCardPreview = ({ screenshots = [], title, status, icon }) => {
                   }}
                   aria-label={`Go to slide ${i + 1}`}
                   className={`h-1.5 rounded-full transition-all duration-300 ${i === currentIdx
-                      ? "w-4 bg-cyan-400 shadow-[0_0_8px_rgba(34,211,238,0.8)]"
-                      : "w-1.5 bg-white/40 hover:bg-white/70"
+                    ? "w-4 bg-cyan-400 shadow-[0_0_8px_rgba(34,211,238,0.8)]"
+                    : "w-1.5 bg-white/40 hover:bg-white/70"
                     }`}
                 />
               ))}
@@ -107,6 +107,63 @@ const ProjectCardPreview = ({ screenshots = [], title, status, icon }) => {
 const Projects = ({ onOpenProject }) => {
   const [showAllProjects, setShowAllProjects] = useState(false);
   const projects = [
+    {
+      id: "employee-exit-predictor",
+      title: "Employee Exit Predictor",
+      status: "COMPLETED",
+      shortDesc:
+        "A full-stack Machine Learning application that predicts employee attrition risk using a tuned Random Forest model, with SHAP-based explainability, batch CSV prediction, analytics dashboards, and prediction history.",
+
+      longDesc:
+        "Employee Exit Predictor is an end-to-end Machine Learning application designed to help HR teams identify employees who may be at risk of leaving an organization. Trained on approximately 15,000 employee records, the system analyzes factors such as job satisfaction, workload, performance evaluation, salary, and company tenure to estimate employee exit probability. It provides individual and batch predictions, interpretable results through SHAP explanations, and interactive analytics to support data-driven HR decisions.",
+
+      role:
+        "Designed and developed the complete end-to-end Machine Learning application, including data analysis, preprocessing, model training and hyperparameter tuning, SHAP-based explainability, FastAPI backend development, React frontend, and SQLite-based prediction history.",
+
+      features: [
+        "Employee attrition prediction with Leave/Stay classification, exit probability, and Low/Medium/High risk levels",
+        "Tuned Random Forest model trained on approximately 15,000 employee records, achieving 0.992 test ROC-AUC",
+        "SHAP-based explainability to identify the key factors influencing individual employee predictions",
+        "Batch CSV prediction to analyze multiple employee records and download scored results",
+        "Interactive analytics dashboard displaying risk distribution, department-wise predictions, and probability trends",
+        "Prediction history management using SQLite to store and review previous predictions",
+        "Model Card dashboard featuring evaluation metrics, feature importance, confusion matrix, and model limitations",
+        "REST API built with FastAPI and automatic API documentation"
+      ],
+
+      challenges:
+        "Handling class imbalance while maintaining reliable prediction performance and making model outputs interpretable. Addressed these challenges through stratified train-test splitting, class-weight balancing, model comparison, hyperparameter tuning, and SHAP-based explanations.",
+
+      tech: [
+        "Python",
+        "Pandas",
+        "NumPy",
+        "Scikit-learn",
+        "Random Forest",
+        "SHAP",
+        "FastAPI",
+        "Pydantic",
+        "React 19",
+        "Vite",
+        "Recharts",
+        "SQLite",
+        "Joblib"
+      ],
+
+      code: "https://github.com/taha-contractor/Employee-Exit-Predictor.git",
+      liveDemo: "",
+
+      screenshots: [
+        "/screenshots/EEP/Predict.png",
+        "/screenshots/EEP/PredictionResult.png",
+        "/screenshots/EEP/BatchCSV.png",
+        "/screenshots/EEP/Analytics.png",
+        "/screenshots/EEP/History.png",
+        "/screenshots/EEP/ModelCard.png"
+      ],
+
+      icon: <FaUsers />
+    },
     {
       id: "autonomous-pdf-form",
       title: "Autonomous PDF Form Filling System",

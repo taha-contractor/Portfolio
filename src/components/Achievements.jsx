@@ -10,6 +10,14 @@ const hasCredentialUrl = (url) => typeof url === "string" && url.trim().length >
 // leave it empty to hide the action on that card.
 const certificates = [
   {
+    src: "/certificates/InfosysMLCert.jpg",
+    title: "Explore Machine Learning using Python",
+    learn: "Understanding fundamental Machine Learning concepts using Python, including data exploration, preprocessing, model building, algorithm evaluation, and applying machine learning techniques to solve real-world problems.",
+    issuer: "Infosys Springboard",
+    year: "2026",
+    credentialUrl: "https://verifyonwingspan.com/"
+  },
+  {
     src: "/certificates/OCI_GenAI.png",
     title: "OCI Generative AI Professional",
     learn: "Deep understanding of Oracle Cloud Infrastructure and Generative AI services, including deploying, managing, and optimizing AI models in enterprise cloud environments.",
