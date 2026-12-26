@@ -229,7 +229,7 @@ const Projects = ({ onOpenProject }) => {
         "Firebase Hosting"
       ],
       code: "https://github.com/taha-contractor/Digital-Menu-Ordering-System",
-      liveDemo: "",
+      liveDemo: "https://digital-menu-ordering-system.web.app/menu?table=T6",
       screenshots: [
         "/screenshots/DMOS/Admin.png",
         "/screenshots/DMOS/Staff.png",
