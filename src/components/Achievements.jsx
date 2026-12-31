@@ -10,7 +10,15 @@ const hasCredentialUrl = (url) => typeof url === "string" && url.trim().length >
 // leave it empty to hide the action on that card.
 const certificates = [
   {
-    src: "/certificates/InfosysMLCert.jpg",
+    src: "/certificates/OracleAgenticAI.png",
+    title: "Agentic AI Certified Foundations Associate",
+    learn: "Understanding core AI Agent concepts and developing practical knowledge of Agentic AI using LangChain, OpenAI Agents SDK, and Model Context Protocol (MCP). Exploring OCI Enterprise AI Agents, Oracle AI Database capabilities for Agentic AI, and Oracle AI Vector Search.",
+    issuer: "Oracle",
+    year: "2026",
+    credentialUrl: "https://catalog-education.oracle.com/pls/certview/sharebadge?id=3D3473D01CED7A1EF6F0CBD3F90C069EEEDD13CD0F21A970AED885C61EAD7D13"
+  },
+  {
+    src: "/certificates/InfosysML.jpg",
     title: "Explore Machine Learning using Python",
     learn: "Understanding fundamental Machine Learning concepts using Python, including data exploration, preprocessing, model building, algorithm evaluation, and applying machine learning techniques to solve real-world problems.",
     issuer: "Infosys Springboard",
@@ -21,7 +29,7 @@ const certificates = [
     src: "/certificates/OCI_GenAI.png",
     title: "OCI Generative AI Professional",
     learn: "Deep understanding of Oracle Cloud Infrastructure and Generative AI services, including deploying, managing, and optimizing AI models in enterprise cloud environments.",
-    issuer: "Oracle University",
+    issuer: "Oracle",
     year: "2025",
     credentialUrl: "https://catalog-education.oracle.com/pls/certview/sharebadge?id=24F2950656C16BB9978706553410229067478E9941A99E6E8E2575C593A2F442"
   },
